@@ -1,0 +1,7 @@
+{
+  "rewrites": [
+    { "source": "/homes", "destination": "/api/homes-proxy?ws_path=/homes" },
+    { "source": "/homes/:path*", "destination": "/api/homes-proxy?ws_path=/homes/:path*" },
+    { "source": "/api/idx", "destination": "/api/homes-proxy?ws_path=/api/idx" }
+  ]
+}

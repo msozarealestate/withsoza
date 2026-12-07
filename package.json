@@ -1,0 +1,9 @@
+{
+  "name": "withsoza",
+  "private": true,
+  "description": "Miguel Soza's realtor site (withsoza.com)",
+  "scripts": {
+    "test": "node --test test/homes-proxy.test.js",
+    "dev": "node scripts/dev-server.mjs"
+  }
+}
