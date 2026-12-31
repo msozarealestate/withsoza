@@ -15,7 +15,7 @@ const {
 
 const FEATURE_OFF_404 = `<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><title>Not found</title></head><body style="font-family:system-ui,sans-serif;padding:60px 20px;text-align:center;color:#444"><h1 style="font-size:22px">Page not found</h1></body></html>`;
 
-const LISTING_MISSING_404 = `<!doctype html><html><head><title>Homes for sale — Miguel Soza, Smart Home Realty</title></head><body><div class="empty">This home isn't available on this site anymore. <a href="/homes/miguel-soza">See all homes</a></div></body></html>`;
+const LISTING_MISSING_404 = `<!doctype html><html><head><title>Homes for sale — Miguel Soza, Keller Williams ONEChicago</title></head><body><div class="empty">This home isn't available on this site anymore. <a href="/homes/miguel-soza">See all homes</a></div></body></html>`;
 
 function mockRes() {
   const res = {
